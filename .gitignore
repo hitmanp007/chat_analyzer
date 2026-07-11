@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+.env/
+
+# VS Code
+.vscode/
+
+# MySQL
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large Data Files
+data/*.txt
